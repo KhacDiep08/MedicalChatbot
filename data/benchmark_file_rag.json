@@ -1,0 +1,2158 @@
+[
+  {
+    "question": "what is Drug Reaction?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Malaria?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Allergy?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Hypothyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Psoriasis?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is GERD?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Chronic cholestasis?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is hepatitis A?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Osteoarthristis?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is (vertigo) Paroymsal  Positional Vertigo?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Hypoglycemia?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Acne?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Diabetes?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Impetigo?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Hypertension?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Peptic ulcer diseae?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Dimorphic hemorrhoids(piles)?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Common Cold?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Chicken pox?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Cervical spondylosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Hyperthyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Urinary tract infection?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Varicose veins?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is AIDS?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Paralysis (brain hemorrhage)?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Typhoid?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Hepatitis B?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Fungal infection?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Hepatitis C?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Migraine?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Bronchial Asthma?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Alcoholic hepatitis?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Jaundice?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Hepatitis E?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Dengue?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Hepatitis D?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Heart attack?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Pneumonia?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Arthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Gastroenteritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "what is Tuberculosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Drug Reaction",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Malaria",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Allergy",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Hypothyroidism",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Psoriasis",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of GERD",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Chronic cholestasis",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of hepatitis A",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Osteoarthristis",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of (vertigo) Paroymsal  Positional Vertigo",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Hypoglycemia",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Acne",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Diabetes ",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Impetigo",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Hypertension ",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Peptic ulcer diseae",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Dimorphic hemmorhoids(piles)",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Common Cold",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Chicken pox",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Cervical spondylosis",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Hyperthyroidism",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Urinary tract infection",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Varicose veins",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of AIDS",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Paralysis (brain hemorrhage)",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Typhoid",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Hepatitis B",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Fungal infection",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Hepatitis C",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Migraine",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Bronchial Asthma",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Alcoholic hepatitis",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Jaundice",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Hepatitis E",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Dengue",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Hepatitis D",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Heart attack",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Pneumonia",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Arthritis",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Gastroenteritis",
+    "golden_question": ""
+  },
+  {
+    "question": "what are precautions of Tuberculosis",
+    "golden_question": ""
+  },
+  {
+    "question": "How is malaria diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of malaria?",
+    "golden_question": ""
+  },
+  {
+    "question": "Which species of mosquitoes transmit malaria?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the lifecycle of the malaria parasite?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is malaria treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can malaria be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is there a vaccine for malaria?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is severe malaria?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the geographic distribution of malaria?",
+    "golden_question": ""
+  },
+  {
+    "question": "How does malaria impact pregnant women?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the body's abnormal immune response to a substance?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of an allergic reaction?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are common allergens that trigger allergic reactions?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is an allergic reaction diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is anaphylaxis, and how is it treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can allergies be managed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of hay fever (allergic rhinitis)?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there risk factors for developing allergies?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can allergies develop at any age?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can food allergies be managed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of hypothyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is hypothyroidism diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the primary cause of hypothyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is hypothyroidism treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can hypothyroidism be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there risk factors for developing hypothyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the complications of untreated hypothyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is hypothyroidism managed during pregnancy?",
+    "golden_question": ""
+  },
+  {
+    "question": "What lifestyle changes can help manage hypothyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "How often should thyroid function be monitored in individuals with hypothyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common triggers for psoriasis flare-ups?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is psoriasis diagnosed by healthcare professionals?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of psoriasis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is psoriasis typically treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there specific risk factors for developing psoriasis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can individuals manage psoriasis symptoms in their daily lives?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can psoriasis affect other parts of the body besides the skin?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is psoriasis different from other skin conditions?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is GERD (Gastroesophageal Reflux Disease) characterized?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of GERD?",
+    "golden_question": ""
+  },
+  {
+    "question": "What triggers acid reflux in GERD?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is GERD diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What lifestyle changes can help manage GERD?",
+    "golden_question": ""
+  },
+  {
+    "question": "What medications are commonly used to treat GERD?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there surgical options for treating GERD?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can GERD lead to complications?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can dietary choices impact GERD symptoms?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is GERD a lifelong condition?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are common side effects of medications?",
+    "golden_question": ""
+  },
+  {
+    "question": "How do people typically react to certain medications?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there specific symptoms indicating a drug reaction?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can drug reactions vary from person to person?",
+    "golden_question": ""
+  },
+  {
+    "question": "What should one do if they suspect a drug reaction?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are all drug reactions harmful?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can one mitigate the risk of drug reactions?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is chronic cholestasis diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the potential complications of untreated chronic cholestasis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is chronic cholestasis a common condition?",
+    "golden_question": ""
+  },
+  {
+    "question": "How does chronic cholestasis differ from acute cholestasis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What lifestyle changes can be beneficial for individuals with chronic cholestasis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What medical interventions are commonly used to manage symptoms of chronic cholestasis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can chronic cholestasis be a precursor to liver transplantation?",
+    "golden_question": ""
+  },
+  {
+    "question": "How often should individuals with chronic cholestasis undergo medical monitoring?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is Hepatitis A?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis A transmitted?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of Hepatitis A?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis A diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the treatment for Hepatitis A?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can Hepatitis A be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for Hepatitis A?",
+    "golden_question": ""
+  },
+  {
+    "question": "How long does Hepatitis A typically last?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can Hepatitis A recur?",
+    "golden_question": ""
+  },
+  {
+    "question": "What should someone do if they suspect they have Hepatitis A?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is osteoarthritis a common condition?",
+    "golden_question": ""
+  },
+  {
+    "question": "What joints are commonly affected by osteoarthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there any risk factors for developing osteoarthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can osteoarthritis be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of hand osteoarthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is osteoarthritis pain managed?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can osteoarthritis progress and worsen over time?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is exercise recommended for individuals with osteoarthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there surgical options for treating severe osteoarthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can weather or climate affect osteoarthritis symptoms?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is Paroxysmal Positional Vertigo (PPV)?",
+    "golden_question": ""
+  },
+  {
+    "question": "What causes Paroxysmal Positional Vertigo?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of Paroxysmal Positional Vertigo?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Paroxysmal Positional Vertigo diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the treatment options for Paroxysmal Positional Vertigo?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can medication be used to treat Paroxysmal Positional Vertigo?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is Paroxysmal Positional Vertigo a chronic condition?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can Paroxysmal Positional Vertigo recur?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there lifestyle changes that can help manage Paroxysmal Positional Vertigo?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the prognosis for individuals with Paroxysmal Positional Vertigo?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is hypoglycemia?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of hypoglycemia?",
+    "golden_question": ""
+  },
+  {
+    "question": "What causes hypoglycemia?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is hypoglycemia diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the treatment for hypoglycemia?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can hypoglycemia be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for hypoglycemia?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is hypoglycemia managed in people with diabetes?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the long-term effects of recurrent hypoglycemia?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is hypoglycemia different from hyperglycemia?",
+    "golden_question": ""
+  },
+  {
+    "question": "What causes acne?",
+    "golden_question": ""
+  },
+  {
+    "question": "How do hormones contribute to acne?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are common types of acne lesions?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is mild acne typically treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the treatment options for moderate to severe acne?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can diet affect acne?",
+    "golden_question": ""
+  },
+  {
+    "question": "How does stress impact acne?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there skincare tips to help prevent acne?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the role of genetics in acne development?",
+    "golden_question": ""
+  },
+  {
+    "question": "How long does it typically take for acne treatments to show results?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can acne leave permanent scars?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there lifestyle factors that can worsen acne?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the recommended approach for treating acne during pregnancy?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is it advisable to pop or squeeze acne lesions?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is diabetes?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the two main types of diabetes?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing Type 2 diabetes?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of diabetes?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is diabetes diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is diabetes managed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the role of insulin in diabetes?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can diabetes lead to complications?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is gestational diabetes managed?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is there a cure for diabetes?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the dietary recommendations for people with diabetes?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of impetigo?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is impetigo treated in children?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the primary symptom of impetigo?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the common treatment for fungal infections?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is impetigo diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there home remedies for impetigo?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can impetigo spread from person to person?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing impetigo?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is impetigo more common in children or adults?",
+    "golden_question": ""
+  },
+  {
+    "question": "How long does it take for impetigo to heal with treatment?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is hypertension?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing hypertension?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is hypertension diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of hypertension?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is hypertension managed?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can hypertension lead to other health complications?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the role of medication in treating hypertension?",
+    "golden_question": ""
+  },
+  {
+    "question": "How often should blood pressure be monitored for someone with hypertension?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there lifestyle changes that can help manage hypertension?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is hypertension more common in certain age groups?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can hypertension be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is Peptic Ulcer Disease?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of Peptic Ulcer Disease?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Peptic Ulcer Disease diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What causes Peptic Ulcer Disease?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing Peptic Ulcer Disease?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Peptic Ulcer Disease managed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What complications can arise from Peptic Ulcer Disease?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is the severity of Peptic Ulcer Disease determined?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can Peptic Ulcer Disease be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Peptic Ulcer Disease different from gastritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What dietary recommendations are beneficial for individuals with Peptic Ulcer Disease?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are Dimorphic Hemorrhoids?",
+    "golden_question": ""
+  },
+  {
+    "question": "What causes Dimorphic Hemorrhoids?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of Dimorphic Hemorrhoids?",
+    "golden_question": ""
+  },
+  {
+    "question": "How are Dimorphic Hemorrhoids diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the difference between internal and external Dimorphic Hemorrhoids?",
+    "golden_question": ""
+  },
+  {
+    "question": "How are Dimorphic Hemorrhoids treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing Dimorphic Hemorrhoids?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can Dimorphic Hemorrhoids be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "How does pregnancy contribute to the development of Dimorphic Hemorrhoids?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there complications associated with Dimorphic Hemorrhoids?",
+    "golden_question": ""
+  },
+  {
+    "question": "What role does a high-fiber diet play in managing Dimorphic Hemorrhoids?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the common cold?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is the common cold transmitted?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the typical symptoms of the common cold?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is the common cold caused by bacteria or viruses?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are some preventive measures for the common cold?",
+    "golden_question": ""
+  },
+  {
+    "question": "How long does a typical common cold last?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can antibiotics treat the common cold?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there any specific medications for treating the common cold?",
+    "golden_question": ""
+  },
+  {
+    "question": "When should someone seek medical attention for a common cold?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can you get the common cold more than once?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can the common cold be differentiated from the flu?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of chickenpox?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is chickenpox transmitted?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can adults get chickenpox?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is there a vaccine for chickenpox?",
+    "golden_question": ""
+  },
+  {
+    "question": "What complications can arise from chickenpox?",
+    "golden_question": ""
+  },
+  {
+    "question": "How long is the incubation period for chickenpox?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is chickenpox diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the treatment for chickenpox?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can you get chickenpox more than once?",
+    "golden_question": ""
+  },
+  {
+    "question": "At what age is the chickenpox vaccine typically administered?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is there a specific antiviral medication for chickenpox?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is cervical spondylosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of cervical spondylosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is cervical spondylosis diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing cervical spondylosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the usual course of treatment for cervical spondylosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there lifestyle changes recommended for managing cervical spondylosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can cervical spondylosis cause complications?",
+    "golden_question": ""
+  },
+  {
+    "question": "How does cervical spondylosis differ from other neck conditions?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there preventive measures for cervical spondylosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What role does physical therapy play in the management of cervical spondylosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can cervical spondylosis affect daily activities?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is hyperthyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "What causes hyperthyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of hyperthyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is hyperthyroidism diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is Graves' disease?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is hyperthyroidism treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can hyperthyroidism lead to complications?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the role of the thyroid gland in the body?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there risk factors for developing hyperthyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is hyperthyroidism managed in pregnant women?",
+    "golden_question": ""
+  },
+  {
+    "question": "What lifestyle changes can help manage hyperthyroidism?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is a urinary tract infection (UTI)?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of a urinary tract infection?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is a urinary tract infection diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing urinary tract infections?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can urinary tract infections be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the treatment for a urinary tract infection?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can urinary tract infections occur in men?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the complications of untreated urinary tract infections?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there lifestyle changes that can help prevent urinary tract infections?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is recurrent urinary tract infection managed?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can urinary tract infections be a sign of another underlying health issue?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are varicose veins?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing varicose veins?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of varicose veins?",
+    "golden_question": ""
+  },
+  {
+    "question": "How are varicose veins diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the conservative treatment options for varicose veins?",
+    "golden_question": ""
+  },
+  {
+    "question": "What medical procedures are available for treating varicose veins?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can lifestyle changes help in managing varicose veins?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is there a link between pregnancy and varicose veins?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can one prevent varicose veins?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there complications associated with untreated varicose veins?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is the success of varicose vein treatments measured?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is AIDS?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is HIV transmitted?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the early symptoms of HIV infection?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is AIDS diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the progression from HIV to AIDS?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is HIV treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can HIV be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the impact of HIV/AIDS globally?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is HIV transmitted from mother to child?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common misconceptions about HIV/AIDS?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is HIV/AIDS awareness promoted?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the long-term effects of living with HIV/AIDS?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is brain hemorrhage?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the connection between brain hemorrhage and paralysis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of paralysis due to brain hemorrhage?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is brain hemorrhage diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the treatment options for paralysis caused by brain hemorrhage?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can paralysis due to brain hemorrhage be permanent?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing brain hemorrhage?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can brain hemorrhage be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the role of rehabilitation in recovering from paralysis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there support groups for individuals dealing with paralysis and their families?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the challenges faced by individuals with paralysis in daily life?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can caregivers support individuals with paralysis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is typhoid fever?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is typhoid fever transmitted?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the early symptoms of typhoid fever?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is typhoid fever diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the complications of untreated typhoid fever?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is typhoid fever treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "What preventive measures can be taken to avoid typhoid fever?",
+    "golden_question": ""
+  },
+  {
+    "question": "How long does it take for symptoms of typhoid fever to appear after exposure?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is typhoid fever a common disease globally?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can typhoid fever be spread from person to person?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of typhoid fever in children?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is antibiotic resistance addressed in the treatment of typhoid fever?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is Hepatitis B?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis B transmitted?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of Hepatitis B?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is there a vaccine for Hepatitis B?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis B diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the primary method of preventing Hepatitis B transmission in healthcare settings?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can Hepatitis B be treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the long-term effects of chronic Hepatitis B infection?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis B transmitted from mother to child?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for Hepatitis B?",
+    "golden_question": ""
+  },
+  {
+    "question": "How often should adults get tested for Hepatitis B?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is Hepatitis B curable?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is a fungal infection?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common types of fungal skin infections?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is a fungal nail infection diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of a fungal infection on the skin?",
+    "golden_question": ""
+  },
+  {
+    "question": "How are topical antifungal medications used to treat fungal infections?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is oral thrush, and how is it treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can systemic antifungal medications have side effects?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is a recurrent or persistent fungal infection managed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing a fungal nail infection?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there natural remedies for treating fungal skin infections?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is a systemic fungal infection diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What precautions can be taken to prevent fungal skin infections?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can fungal infections affect internal organs?",
+    "golden_question": ""
+  },
+  {
+    "question": "How long does it typically take to see improvement with antifungal treatment?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is Hepatitis C?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis C diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of acute Hepatitis C infection?",
+    "golden_question": ""
+  },
+  {
+    "question": "How does chronic Hepatitis C differ from acute infection?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis C transmitted sexually?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the treatment for Hepatitis C?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can Hepatitis C be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for Hepatitis C?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis C managed during pregnancy?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the long-term effects of untreated Hepatitis C?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis C prevented in healthcare settings?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the role of liver biopsy in assessing Hepatitis C?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common triggers for migraines?",
+    "golden_question": ""
+  },
+  {
+    "question": "How are migraines different from regular headaches?",
+    "golden_question": ""
+  },
+  {
+    "question": "What medications are commonly used to treat migraines?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can lifestyle changes help prevent migraines?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there any dietary triggers for migraines?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is an aura in the context of migraines?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can weather changes trigger migraines?",
+    "golden_question": ""
+  },
+  {
+    "question": "How do doctors diagnose migraines?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is a migraine diary, and how is it useful?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can hormonal changes affect migraines?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there preventive medications for migraines?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can relaxation techniques help manage migraines?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is bronchial asthma?",
+    "golden_question": ""
+  },
+  {
+    "question": "What causes bronchial asthma?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is bronchial asthma diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of bronchial asthma?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is bronchial asthma treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can bronchial asthma be managed through lifestyle changes?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common triggers for bronchial asthma attacks?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is bronchial asthma a curable condition?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there preventive measures for bronchial asthma?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can bronchial asthma develop in adulthood?",
+    "golden_question": ""
+  },
+  {
+    "question": "How does bronchial asthma differ from other respiratory conditions?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is alcoholic hepatitis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of alcoholic hepatitis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is alcoholic hepatitis diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the role of alcohol in causing hepatitis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is the severity of alcoholic hepatitis determined?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the treatment for alcoholic hepatitis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can alcoholic hepatitis be reversed with lifestyle changes?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there long-term consequences of alcoholic hepatitis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How does alcohol damage the liver in alcoholic hepatitis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can moderate alcohol consumption cause alcoholic hepatitis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the role of nutrition in managing alcoholic hepatitis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is jaundice?",
+    "golden_question": ""
+  },
+  {
+    "question": "What causes jaundice?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of jaundice?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is jaundice diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the role of the liver in jaundice?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can jaundice be a symptom of other underlying conditions?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is viral hepatitis related to jaundice?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the treatment options for jaundice?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is jaundice a contagious condition?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can newborns experience jaundice?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is jaundice managed during pregnancy?",
+    "golden_question": ""
+  },
+  {
+    "question": "What preventive measures can be taken to avoid jaundice?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is Hepatitis E?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis E transmitted?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of Hepatitis E?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is there a vaccine for Hepatitis E?",
+    "golden_question": ""
+  },
+  {
+    "question": "How long does it take for Hepatitis E symptoms to appear after infection?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can Hepatitis E become chronic?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the treatment for Hepatitis E?",
+    "golden_question": ""
+  },
+  {
+    "question": "Who is at risk of Hepatitis E?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis E diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can Hepatitis E be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there complications associated with Hepatitis E?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis E managed during pregnancy?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is Dengue fever?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Dengue fever diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of Dengue fever?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Dengue fever treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is Dengue hemorrhagic fever?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Dengue hemorrhagic fever different from Dengue fever?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Dengue shock syndrome diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for severe Dengue infection?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Dengue fever prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the role of a Dengue vaccine in prevention?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Dengue transmitted?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the incubation period for Dengue fever?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can Dengue be transmitted from person to person?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is Hepatitis D?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis D transmitted?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of Hepatitis D?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis D diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the relationship between Hepatitis D and Hepatitis B?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis D prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the course of treatment for Hepatitis D?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can Hepatitis D be chronic?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis D managed during pregnancy?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the complications associated with Hepatitis D?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is Hepatitis D different from other types of viral hepatitis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of a heart attack?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is a heart attack diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the role of cholesterol in heart attacks?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is a heart attack treated in the emergency room?",
+    "golden_question": ""
+  },
+  {
+    "question": "What lifestyle changes help prevent heart attacks?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the difference between a heart attack and cardiac arrest?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the significance of family history in heart attack risk?",
+    "golden_question": ""
+  },
+  {
+    "question": "How does age impact the risk of heart attacks?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of a silent heart attack?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is heart attack recovery managed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing a heart attack?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is a heart attack different in women?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is pneumonia?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of pneumonia?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is pneumonia diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the main causes of pneumonia?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the treatment for bacterial pneumonia?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can viral pneumonia be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is pneumonia different from the common cold?",
+    "golden_question": ""
+  },
+  {
+    "question": "Are there specific risk factors for developing pneumonia?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is aspiration pneumonia?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is pneumonia managed at home?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can pneumonia lead to complications?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is pneumonia contagious?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is fungal pneumonia treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the long-term effects of pneumonia?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is arthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How many types of arthritis are there?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is osteoarthritis and how does it differ from rheumatoid arthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of arthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is arthritis diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing arthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the role of inflammation in arthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is osteoarthritis managed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the treatment options for rheumatoid arthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can arthritis be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "How does exercise benefit arthritis patients?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is juvenile idiopathic arthritis (JIA)?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is gout different from other types of arthritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is gastroenteritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common symptoms of gastroenteritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is gastroenteritis diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common causes of viral gastroenteritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is bacterial gastroenteritis transmitted?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the treatment for viral gastroenteritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is bacterial gastroenteritis treated?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the complications of severe gastroenteritis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How can gastroenteritis be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the duration of gastroenteritis symptoms?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is gastroenteritis managed at home?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can gastroenteritis affect people of all ages?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is tuberculosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is tuberculosis transmitted?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the symptoms of active tuberculosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is tuberculosis diagnosed?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is latent tuberculosis infection (LTBI)?",
+    "golden_question": ""
+  },
+  {
+    "question": "What is the treatment for active tuberculosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can tuberculosis be prevented?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the risk factors for developing tuberculosis?",
+    "golden_question": ""
+  },
+  {
+    "question": "Is tuberculosis curable?",
+    "golden_question": ""
+  },
+  {
+    "question": "How does drug-resistant tuberculosis develop?",
+    "golden_question": ""
+  },
+  {
+    "question": "What are the common side effects of tuberculosis medications?",
+    "golden_question": ""
+  },
+  {
+    "question": "Can tuberculosis affect organs other than the lungs?",
+    "golden_question": ""
+  },
+  {
+    "question": "How is tuberculosis in pregnant women managed?",
+    "golden_question": ""
+  }
+]
